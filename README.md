@@ -62,6 +62,7 @@ me.say_hi()
 - 🌱 &nbsp; Actively mastering **MySQL**, **Machine Learning** & **Scikit-Learn**
 - ✅ &nbsp; Proficient in **Python · NumPy · Pandas · Matplotlib · Seaborn**
 - 🤖 &nbsp; Next milestone → **Deep Learning · TensorFlow · PyTorch · Deployment**
+- 🌐 &nbsp; Building **[No AI Tag](https://noaitag.site)**, a private browser-based metadata and provenance toolkit
 - 🌐 &nbsp; Projects live at **[ratul.site](https://ratul.site)** · **[ratul.cloud](https://ratul.cloud)** · **[webforsell.shop](https://webforsell.shop)**
 - 🏆 &nbsp; Active on **Codeforces · Beecrowd**
 - 💬 &nbsp; Ask me about **Python, Web Scraping, Data Analysis, EDA**
@@ -146,6 +147,7 @@ me.say_hi()
 | 🔗 Project | 📝 Description | 🚀 Status |
 |:---:|:---:|:---:|
 | [🌐 **Ratul.site**](https://ratul.site) | Personal Portfolio Website | ✅ Live |
+| [🟩 **No AI Tag**](https://noaitag.site) | Private metadata inspector, C2PA provenance check and metadata cleaner, runs in your browser | ✅ Live |
 | [☁️ **Ratul.cloud**](https://ratul.cloud) | Cloud Services & Projects Hub | ✅ Live |
 | [🛒 **WebForSell.shop**](https://webforsell.shop) | Website Selling Marketplace | ✅ Live |
 | 📊 **Customer Churn Analysis** | EDA + ML Classification Project | ✅ Done |
